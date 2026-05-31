@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+.cph/
+
+# C/C++ build outputs
+*.bin
+*.out
+*.exe
+*.o
+*.obj
+a.out
+
+# Java build outputs
+*.class
+
+# Generic temp files
+*.log
+*.tmp
